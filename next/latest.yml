@@ -1,8 +1,8 @@
-version: 0.3.2
+version: 0.4.0
 files:
-  - url: Gili-Setup-0.3.2.exe
-    sha512: TOIdFB4eIarC8Qt8+Fj1d6JK2jHzJKFcTfvb4PPwui6/P+xIJ3H02+AxMNbj3mRZ2AoVREHfaSwSPQ3UIMl99w==
-    size: 113437870
-path: Gili-Setup-0.3.2.exe
-sha512: TOIdFB4eIarC8Qt8+Fj1d6JK2jHzJKFcTfvb4PPwui6/P+xIJ3H02+AxMNbj3mRZ2AoVREHfaSwSPQ3UIMl99w==
-releaseDate: '2026-12-22T11:16:58.300Z'
+  - url: Gili-Setup-0.4.0.exe
+    sha512: h3phwUQc0//rNzwFgm8yyAsznjPw1jXmhjqDjKRFjNBgm52TVgHVgmV4FEsklitnVmUubYG/uHyQX7yXN+jqew==
+    size: 113456487
+path: Gili-Setup-0.4.0.exe
+sha512: h3phwUQc0//rNzwFgm8yyAsznjPw1jXmhjqDjKRFjNBgm52TVgHVgmV4FEsklitnVmUubYG/uHyQX7yXN+jqew==
+releaseDate: '2026-12-22T12:31:17.901Z'
