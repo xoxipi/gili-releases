@@ -1,1 +1,1 @@
-Check for updates from the menu (right-click the island).
+New: right-click the island and choose Check for updates.
