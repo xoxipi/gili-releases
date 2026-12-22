@@ -1,3 +1,3 @@
-- Rest on the cover to see it large, with controls and volume. Click it to go to the song.
-- Lyrics on the bar. Turn them on in Settings.
-- The cover glows to the beat.
+- Nine colour themes. Pick one in Settings.
+- A darker look with soft gradients, and a panel you can make see-through.
+- The cover stays still. Only the light behind it follows the beat.
