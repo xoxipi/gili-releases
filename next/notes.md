@@ -1,1 +1,1 @@
-Tasks, focus timer, music, calendar and notes, and an icon when there is a newer version.
+Same as 0.3.0, to try the update icon.
