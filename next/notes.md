@@ -1,4 +1,2 @@
-- Everything for today on one screen, and pages you scroll through: To-do, Bookmarks, Clipboard, Habits, Insights.
-- The task you are working on stays in sight while the timer runs.
-- A stopwatch, the laptop battery, and music that shows where it plays.
-- Alt+B saves the page in your browser.
+- Set the size of the bar, its text and the panel in Settings.
+- Music shows the real cover or video picture instead of the browser logo.
