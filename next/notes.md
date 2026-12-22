@@ -1,1 +1,1 @@
-Same as 0.3.0, to try the update icon.
+Check for updates from the menu (right-click the island).
