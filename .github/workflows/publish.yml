@@ -1,0 +1,16 @@
+name: Publish
+# Only runs when a person presses "Run workflow"
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(bash publish.sh)
+          gh release create "v$V" files/* --target "$GITHUB_SHA" --title "Gili $V" --notes-file next/notes.md --latest
+          echo "Gili $V is out: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/latest" >> "$GITHUB_STEP_SUMMARY"
