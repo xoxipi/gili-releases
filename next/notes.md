@@ -1,2 +1,3 @@
-- Set the size of the bar, its text and the panel in Settings.
-- Music shows the real cover or video picture instead of the browser logo.
+- Rest on the cover to see it large, with controls and volume. Click it to go to the song.
+- Lyrics on the bar. Turn them on in Settings.
+- The cover glows to the beat.
