@@ -1,10 +1,16 @@
 name: Publish
-# Only runs when a person presses "Run workflow"
-on: workflow_dispatch
+# Publishes the version in next/. It runs by itself only while the owner keeps the
+# repository variable AUTO_PUBLISH set to true; otherwise a person presses "Run workflow".
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [next/latest.yml]
 permissions:
   contents: write
 jobs:
   publish:
+    if: github.event_name == 'workflow_dispatch' || vars.AUTO_PUBLISH == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -12,5 +18,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           V=$(bash publish.sh)
+          if gh release view "v$V" >/dev/null 2>&1; then echo "Gili $V is already out"; exit 0; fi
           gh release create "v$V" files/* --target "$GITHUB_SHA" --title "Gili $V" --notes-file next/notes.md --latest
           echo "Gili $V is out: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/latest" >> "$GITHUB_STEP_SUMMARY"
