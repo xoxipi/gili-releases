@@ -1,3 +1,2 @@
-- Files: drag any file onto the bar to keep it. It stays on your computer.
-- Convert pictures, PDFs and Office documents. Word, Excel and PowerPoint need Microsoft Office or LibreOffice.
-- Attach files to a task and find them beside the timer.
+- Give a task its files, links and a background sound. Starting the task opens everything and runs the timer.
+- Files and links of the task stay one click away beside the timer.
