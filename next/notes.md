@@ -1,2 +1,4 @@
-- Give a task its files, links and a background sound. Starting the task opens everything and runs the timer.
-- Files and links of the task stay one click away beside the timer.
+- Arrange the Today page your way: move, swap, add and take out widgets.
+- Make your own: counter, countdown, world clock, buttons, checklist or sticky note.
+- Search everything with Ctrl+F.
+- Calendar reminders no longer come twice after a restart.
