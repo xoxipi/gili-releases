@@ -1,3 +1,3 @@
-- Nine colour themes. Pick one in Settings.
-- A darker look with soft gradients, and a panel you can make see-through.
-- The cover stays still. Only the light behind it follows the beat.
+- Files: drag any file onto the bar to keep it. It stays on your computer.
+- Convert pictures, PDFs and Office documents. Word, Excel and PowerPoint need Microsoft Office or LibreOffice.
+- Attach files to a task and find them beside the timer.
